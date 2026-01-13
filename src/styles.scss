@@ -1,1 +1,12 @@
 /* You can add global styles to this file, and also import other style files */
+@use 'ngx-scrollbar' as scrollbar;
+
+:root {
+  @include scrollbar.ng-scrollbar-overrides((
+    track-color: rgb(0 0 0 / 30%),
+    track-thickness: 18px,
+    track-hover-thickness: 24px,
+    thumb-min-size: 20px,
+    track-offset: 5px,
+  ));
+}
